@@ -17,7 +17,8 @@ export GOOGLE_APPLICATION_CREDENTIALS=~/dotfiles/Relesys-Core-Service-Account.js
 
 export TERM=xterm-256color
 
-export JIRATOKEN=ATATT3xFfGF07g0uJio3b2TOeOywba6TpbytpQ3wqDQXCFRNxLFvs0axgx4aYsAr5YiqghlOt-KbVa_DnRaLm_cZDGgaOL09Sss6m7eI-UE4a6vS-St22LhGSD3Vd6npBavO_XrrZNSzcT68LHHrSoMItDLc-nEqxF2555mzynlsBUiw0LPCx-c=33231C52
+# Machine-local secrets, not tracked in git
+[ -f ~/.zshrc.local ] && source ~/.zshrc.local
 
 export PATH="/opt/homebrew/opt/openjdk/bin:$PATH"
 export CPPFLAGS="-I/opt/homebrew/opt/openjdk/include"
@@ -32,3 +33,4 @@ autoload -U compinit && compinit
 eval "$(zoxide init zsh)"
 eval "$(starship init zsh)"
 export PATH="/Applications/CMake.app/Contents/bin:$PATH"
+eval "$(/Users/mathiasvanner/.local/bin/mise activate zsh)"
